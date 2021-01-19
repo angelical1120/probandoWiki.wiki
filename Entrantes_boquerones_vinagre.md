@@ -18,4 +18,6 @@ Lava los pimientos con agua, sécalos y ponlos en la bandeja de horno (mejor for
 Píntalos con aceite, ponlos en la bandeja e introdúcelos en el horno a una altura media durante 30 minutos a 180º. Están listos cuando la piel apenas presenta algunas manchas negras quemadas.
 Apaga el horno  y deja la bandeja sudando dentro unas 2-3 horas.
 
- 
+ [Mas Entrantes](Entrantes)
+
+[Inicio](Home)
