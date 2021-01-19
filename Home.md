@@ -4,7 +4,7 @@
 <img src="https://unareceta.com/wp-content/uploads/2017/02/canapes.jpg" width="260" height="230">
 
 
-## [primer plato](primer plato)
+## [Primer Plato](Primer Plato)
 <img src="https://i.blogs.es/483df4/ensalada-hortalizas-jamon1/1366_2000.jpg" width="270" height="230">
 
 
