@@ -7,4 +7,4 @@ Primeros Platos
 ### [Tradicionales](primero_Tradicionales)
 ### [Todos](primero_Todos)
 
-[inicio](Home)
+[Inicio](Home)
