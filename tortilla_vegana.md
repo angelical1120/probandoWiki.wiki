@@ -11,4 +11,5 @@ Cuando la patata y la cebolla estén listas, escurrimos sobre un colador para re
 Calentamos un poco de aceite en una sartén mediana y cuajamos a fuego bajo durante unos cinco minutos por cada lado, remetiendo los bordes hacia abajo para darle forma. Es importante respetar el tiempo de cuajado para que la harina no quede cruda
 
 [Mas platos](Segundo_Plato)
+
 [Inicio](Home)
