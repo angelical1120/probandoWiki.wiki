@@ -1,1 +1,2 @@
 primeros platos
+[inicio](Home)
