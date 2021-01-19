@@ -16,7 +16,7 @@
 
 ### postres
 
-<img src="https://i.blogs.es/ebe969/a3/1366_2000.jpg" width="270" height="230">
+<img src="https://i.blogs.es/ebe969/a3/1366_2000.jpg" width="230" height="270">
 
 
 ### Menús 
