@@ -1,5 +1,6 @@
 ### Aquí os dejo deliciosas recetas de entrantes
-### Vegetarianos
+
+### [Vegetarianos](Entrantes_Vegetarianos)
 ### vegano
 ### originales
 ### tradicionales
