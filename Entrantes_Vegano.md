@@ -1,3 +1,3 @@
 Champiñones al horno crujientes
-## [Entrantes](Entrantes)
-<img src="https://unareceta.com/wp-content/uploads/2017/02/canapes.jpg" width="260" height="230">
+## [Champiñones al horno crujientes](Champiñones_crujientes)
+<img src="https://i.blogs.es/43214f/picoteo1/1366_2000.jpg" width="260" height="230">
