@@ -15,4 +15,4 @@
 
 [inicio](Home)
 
-[Mas entrantes](Entrantes)
+[Tipos de entrantes](Entrantes)
