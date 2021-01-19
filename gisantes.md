@@ -1,5 +1,5 @@
 ## Ingredientes
-* gisantes
+* guisantes
 * jamón 
 
 [Mas Platos](Primer_plato)
