@@ -6,7 +6,7 @@
 
 ### plato principal
 
-<img src="https://i.blogs.es/483df4/ensalada-hortalizas-jamon1/1366_2000.jpg" width="260" height="230">
+<img src="https://i.blogs.es/483df4/ensalada-hortalizas-jamon1/1366_2000.jpg" width="270" height="230">
 
 
 
