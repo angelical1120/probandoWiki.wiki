@@ -7,4 +7,4 @@
 ### [Tradicionales](Segundo_Tradicionales)
 ### [Todos](Segundo_Todos)
 
-[inicio](Home)
+[Inicio](Home)
