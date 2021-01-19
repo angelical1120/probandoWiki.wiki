@@ -10,8 +10,7 @@ Productos frescos
 * Cúrcuma o colorante
 * Zumo 1/2 limón
 
-[inicio](Home)
+[Mas Platos](Primer_Plato)
 
-
-[Mas Platos](Primer_plato)
+[Inicio](Home)
 
