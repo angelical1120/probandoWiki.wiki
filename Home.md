@@ -1,4 +1,18 @@
-# Bienbenidos a la wike de la practica ProbandoWiki!
+# ## bienbenido a las mejores recetas
+
+### entrantes
+
+### plato principal
+
+<img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a">
+
+
+
+### segundo plato
+
+
+
+### postres
 
 Aquí es lo donde crearemos la pagina de wiki para el ejercicio de clase que tenemos que hacer
 lo que ytenemos que hacer para esta practica es:
