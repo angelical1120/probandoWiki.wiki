@@ -20,3 +20,7 @@ Incorporamos la mezcla sólida y la leche hasta conseguir la base perfecta.
 Dividimos la masa en los distintos moldes, horneamos unos 30 minutos las tartas y 14 los muffins.
 Colocamos las tres capas de tarta amontonadas con un poco de crema de cacao, dulce de leche o mermelada.
 Fundimos el chocolate blanco y lo colocamos por encima, que cubra las capas y los muffins Disponemos las nubes, les ponemos ojos gracias a los chips de chocolate.
+
+[Mas postres](Postre)
+
+[Inicio](Home)
