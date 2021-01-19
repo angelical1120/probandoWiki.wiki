@@ -3,6 +3,6 @@
 ### [Vegetarianos](Entrantes_Vegetarianos)
 ### [Vegano](Entrantes_Vegano)
 ### [Originales](Entrantes_Originales)
-### tradicionales
-### todos
+### [Tradicionales](Entrantes_Tradicionales)
+### [Todos](Entrantes_Todos)
 [inicio](Home)
