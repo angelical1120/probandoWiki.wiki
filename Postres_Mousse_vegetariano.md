@@ -14,4 +14,8 @@ Incorporar el queso fresco batido desnatado, escurrido, y triturar un poco más 
 
 Combinar el agar-agar y calentar en un cazo a fuego suave, hasta justo llevar a ebullición. Remover bien y repartir en moldes, vasitos o un gran molde grande. Esperar a que enfríe un poco y llevar a la nevera, donde tendrá que reposar como mínimo dos horas.
 
+[Mas platos](Segundo_Plato)
+
+[Inicio](Home)
+
 Nota: es importante leer bien las instrucciones del agar-agar, ya que cada marca puede dar indicaciones distintas. Se puede sustituir por 9 hojas de gelatina en láminas o gelatina neutra en polvo. Queremos una textura cremosa, no gelatinosa, por eso no es recomendable usar más de 2 g.
