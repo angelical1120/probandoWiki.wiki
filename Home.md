@@ -2,7 +2,7 @@
 
 Aquí es lo donde crearemos la pagina de wiki
 
-*bla
-*ble
-*bli
+* bla
+* ble
+* bli
 
