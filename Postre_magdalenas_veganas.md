@@ -18,3 +18,7 @@ Precalentar el horno a 180ºC y engrasar 8 moldes individuales, de tipo magdalen
 Disponer en un recipiente la harina de repostería, la avellana molida, la levadura química, el azúcar vainillado, la sal y la canela. Mezclar bien con unas varillas y tamizar encima el cacao puro en polvo. Rallar la piel de la naranja lavada y agregar los dos tipos de azúcar. Echar también la leche y mezclar lo justo hasta tener una masa húmeda sin grumos.
 
 Repartir en los moldes y hornear durante unos 20 minutos, hasta que al pincharlos con un palillo salga limpio. Dejar enfriar sobre una rejilla y servir con azúcar glasé tamizado, o con una cobertura de chocolate, si apetece.
+
+[Mas postres](Postre)
+
+[Inicio](Home)
