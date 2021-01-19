@@ -5,4 +5,5 @@
 ### [Originales](Entrantes_Originales)
 ### [Tradicionales](Entrantes_Tradicionales)
 ### [Todos](Entrantes_Todos)
-[inicio](Home)
+
+[Inicio](Home)
