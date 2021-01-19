@@ -4,4 +4,4 @@
 
 [inicio](Home)
 
-[Mas entrantes](Primer_Plato)
+[Mas Platos](Primer_Plato)
