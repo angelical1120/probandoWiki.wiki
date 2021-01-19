@@ -1,7 +1,6 @@
-## [guisantes con jamon](gisantes)
+## [Guisantes con jamón](guisantes)
 <img src="https://crujienteyaldente.com/wp-content/uploads/2020/10/guisantes-con-jam%C3%B3n.jpg" width="400" height="290">
 
+[Mas Platos](Primer_plato)
 
-[inicio](Home)
-
-[Mas Platos](Primer_Plato)
+[Inicio](Home)
