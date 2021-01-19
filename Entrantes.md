@@ -2,7 +2,7 @@
 
 ### [Vegetarianos](Entrantes_Vegetarianos)
 ### [Vegano](Entrantes_Vegano)
-### originales
+### [Originales](Entrantes_Originales)
 ### tradicionales
 ### todos
 [inicio](Home)
