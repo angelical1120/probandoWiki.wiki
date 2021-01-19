@@ -13,3 +13,7 @@
 3. Salpimentamos los filetes y los pasamos muy ligeramente por harina. Los llevamos a la sartén con los ajos a medio hacer. No es necesario que doren, se terminarán de hacer con la cocción del plato.
 4. Damos la vuelta a los filetes y añadimos el vino. Mientras evapora el alcohol vamos moviendo la cazuela en vaivén para que vaya ligando la salsa de vino con la harina que hemos puesto a los filetes.
 5. En cuando evapore el alcohol regulamos el nivel de salsa con un poquito de agua (o si prefieres puedes poner leche para dar más cremosidad) y en cuanto dé un hervor ya podemos retirar y servir.
+
+[Mas platos](Segundo_Plato)
+
+[Inicio](Home)
