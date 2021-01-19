@@ -1,4 +1,4 @@
-##Ingredientes
+## Ingredientes
 Para 4 personas
 Champiñones grandes
 6
@@ -12,7 +12,7 @@ Diente de ajo rallado o muy picado
 Tomillo fresco o seco
 Pimienta negra molida
 Sal
-##Cómo hacer champiñones al horno crujientes
+## Cómo hacer champiñones al horno crujientes
 Precalentamos el horo a 180ºC. Limpiamos bien los champiñones retirando los posibles restos de arena que puedan tener. Los cortamos en láminas de unos dos milímetros y colocamos en un cuenco amplio para poder aliñarlos.
 
 Agregamos el aceite de oliva virgen extra, la sal, el pimentón, un ajo muy picado, y las hierbas aromáticas. Removemos bien y mezclamos para que todos los ingredientes se impregnen sobre las láminas de champiñón.
