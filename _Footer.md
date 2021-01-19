@@ -1,1 +1,1 @@
-contacto:ggaas@gmail.com
+envíanos tus deliciosas recetas:ggaas@gmail.com
