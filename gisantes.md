@@ -1,5 +1,5 @@
 ## Ingredientes
-* gigantea
+* gisantes
 * jamón 
 
 [Mas Platos](Primer_plato)
