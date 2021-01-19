@@ -18,6 +18,6 @@ Combinar el agar-agar y calentar en un cazo a fuego suave, hasta justo llevar a 
 
 Nota: es importante leer bien las instrucciones del agar-agar, ya que cada marca puede dar indicaciones distintas. Se puede sustituir por 9 hojas de gelatina en láminas o gelatina neutra en polvo. Queremos una textura cremosa, no gelatinosa, por eso no es recomendable usar más de 2 g.
 
-[Mas platos](Segundo_Plato)
+[Mas postres](Postre)
 
 [Inicio](Home)
