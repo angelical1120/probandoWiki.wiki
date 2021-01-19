@@ -2,3 +2,4 @@
 <img src="https://www.pequeocio.com/wp-content/uploads/2011/10/pure-patatas-navidad.jpg" width="260" height="230">
 
 [inicio](Home)
+[mas entrantes](Entrantes)
