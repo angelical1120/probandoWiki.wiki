@@ -13,7 +13,7 @@
 
 <img src="https://i.blogs.es/b2bcd9/seitan/1366_2000.jpg" width="270" height="230">
 
-## [postre](postre)
+## [Postre](postre)
 
 <img src="https://i.blogs.es/ebe969/a3/1366_2000.jpg" width="230" height="270">
 
