@@ -12,7 +12,7 @@
 
 ### segundo plato
 
-
+<img src="https://i.blogs.es/b2bcd9/seitan/1366_2000.jpg" width="270" height="230">
 
 ### postres
 
