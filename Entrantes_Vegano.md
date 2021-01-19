@@ -5,3 +5,5 @@
 <img src="https://i.blogs.es/b4e68c/samosas/1366_2000.jpg" width="250" height="260">
 
 [inicio](Home)
+
+[Mas entrantes](Entrantes)
