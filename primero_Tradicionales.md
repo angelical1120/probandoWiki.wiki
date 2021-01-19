@@ -1,5 +1,5 @@
 ## [gisantes con jamon](gisantes)
-<img src="https://crujienteyaldente.com/wp-content/uploads/2020/10/guisantes-con-jam%C3%B3n.jpg" width="230" height="260">
+<img src="https://crujienteyaldente.com/wp-content/uploads/2020/10/guisantes-con-jam%C3%B3n.jpg" width="230" height="270">
 
 
 [inicio](Home)
