@@ -9,3 +9,7 @@ Productos frescos
 * 1/2 Cta levadura royal
 * Cúrcuma o colorante
 * Zumo 1/2 limón
+
+[inicio](Home)
+
+[Mas Platos](Primer_Plato)
