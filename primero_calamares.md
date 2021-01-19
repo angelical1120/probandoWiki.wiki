@@ -12,4 +12,4 @@ Productos frescos
 
 [inicio](Home)
 
-[Mas Platos veganos](Primero_vegano)
+[Mas Platos veganos](primero_Vegano)
