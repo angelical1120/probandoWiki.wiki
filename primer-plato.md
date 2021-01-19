@@ -1,2 +1,0 @@
-primeros platos
-[inicio](Home)
