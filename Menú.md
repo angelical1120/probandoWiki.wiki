@@ -13,4 +13,4 @@
 
 puedes encontrar como se hace en https://www.directoalpaladar.com/directo-al-paladar/siete-menus-completos-para-cena-san-valentin-inolvidable
 
-[inicio](Home)
+[Inicio](Home)
