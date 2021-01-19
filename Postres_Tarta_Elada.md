@@ -21,3 +21,7 @@ Separa los rectángulos de chocolate del papel con mucho cuidado para que no se 
 
 Paso 5
 Termina de montar la tarta como si fuera un milhojas, alternando capas de ambos ingredientes hasta agotarlos. Cubre con film de cocina y deja en el congelador un mínimo de 12 horas. Retírala unos minutos antes de servirla y desmóldala volcándola sobre una fuente. Decórala con las virutas de chocolate y la menta lavada y seca.
+
+[Mas postres](Postre)
+
+[Inicio](Home)
