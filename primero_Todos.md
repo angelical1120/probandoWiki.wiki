@@ -13,4 +13,4 @@
 
 [inicio](Home)
 
-[Mas Platos](Primer_Plato)
+[Tipos de primeros](Primer_Plato)
