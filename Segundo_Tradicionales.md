@@ -1,7 +1,7 @@
 Falafel ligero
-## [Tortilla de patata vegana](tortilla_vegana)
+## [Filetes en salsa](Segundo_filetes)
 
-<img src="https://i.blogs.es/d0ba7b/tortilla-patatas/1366_2000.jpg" width="400" height="290">
+<img src="https://www.divinacocina.es/wp-content/uploads/filetes-en-salsa-lomo-2.jpg" width="400" height="290">
 
 [inicio](Home)
 
