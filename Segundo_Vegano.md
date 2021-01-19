@@ -5,4 +5,4 @@ Falafel ligero
 
 [inicio](Home)
 
-[Mas Platos](Primer_Plato)
+[Mas Platos](Segundo_Plato)
