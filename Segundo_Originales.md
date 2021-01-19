@@ -1,7 +1,7 @@
 
-## [Platos de pescado](Segundo_Pescado)
+## [Calamares en su tinta](Segundo_calamares)
 
-<img src="https://i.blogs.es/cff363/nochevieja-bacalao/1366_2000.jpg" width="400" height="290">
+<img src="https://i.blogs.es/5fb913/calamares-con-sobrasada-01/1366_2000.jpeg" width="400" height="290">
 
 [inicio](Home)
 
