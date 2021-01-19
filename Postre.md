@@ -1,5 +1,5 @@
 ### Aquí os dejo deliciosas recetas de entrantes
-Primeros Platos
+## Postres
 
 ### [Vegetarianos](Postres_Vegeratianos)
 ### [Vegano](Postres_Vegano)
